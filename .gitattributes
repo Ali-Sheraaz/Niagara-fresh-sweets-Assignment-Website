@@ -1,0 +1,4 @@
+# keep Unix line endings (the server breaks on Windows CRLF)
+*.php text eol=lf
+*.js  text eol=lf
+*.css text eol=lf
