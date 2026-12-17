@@ -1,0 +1,190 @@
+/* Ali Sheraz 8435026
+	A4
+	newly added would be nightmode which is part of the extra 
+	and changing the csss so its not hardcoded and properly updates the nightmode 
+	cleaned up a bit and and oragnized */
+	
+
+:root { 
+--bg: #FAF0E6; --text: #000; --accent: FireBrick; 
+--card: #fff; --blue: #008CBA; --red: #B22222; 
+--line: #C0C0C0; }
+
+:root[data-theme="dark"] { 
+--bg: #1a1a1f; --text: #eee; --accent: #c0392b; 
+--card: #2d2d34; --blue: #5cc8ee; --red: #ff6b6b; 
+--line: #555; }
+
+* { box-sizing: 
+border-box; }
+
+body { 
+background: var(--bg); 
+color: var(--text); 
+margin: 20px; 
+}
+h1, h2, .product-title { 
+color: var(--accent); }
+
+a { 
+color: var(--blue); 
+}
+
+input, textarea { background: var(--card); color: var(--text); border: 2px solid var(--line); border-radius: 4px; padding: 6px; max-width: 100%; }
+
+/* banner and footer */
+.header-banner { 
+position: relative; 
+background: var(--accent); 
+text-align: center; 
+padding: 40px 20px; 
+border-radius: 4px; 
+}
+
+.header-banner h2, .header-banner p, .user-box, .user-box a { color: #fff; }
+
+.user-box, .theme-btn { 
+position: absolute; right: 18px; 
+}
+.user-box { top: 12px; }
+
+.theme-btn { 
+top: 48px; background: none; color: #fff; 
+border: 1px solid #fff; border-radius: 4px; 
+cursor: pointer; }
+
+.nav-menu { list-style: none; padding: 0; }
+
+.nav-menu li { display: inline-block; margin-right: 15px; }
+
+footer { 
+margin-top: 30px;
+ border-top: 1px solid var(--line); 
+padding-top: 15px; }
+
+.centre { text-align: center; }
+
+
+/* buttons */
+.button2, .button3 { display: inline-block; background: var(--card); padding: 8px 16px; margin-top: 10px; border-radius: 4px; text-decoration: none; cursor: pointer; }
+.button2 { border: 2px solid var(--blue); color: var(--blue); }
+.button3 { border: 2px solid var(--red); color: var(--red); }
+.button2:hover, .wishlist-btn.in-list { background: var(--blue); color: #fff; }
+.button3:hover { background: var(--red); color: #fff; }
+.wishlist-btn.in-list { background: var(--red); }
+
+
+/* product grid */
+.product-grid, .flex-section, .search-bar, .chips, .tag-line { 
+display: flex; 
+flex-wrap: wrap;
+ gap: 12px; 
+ }
+ 
+.product-item { flex: 1 1 250px; text-align: center;
+ border: 4px solid var(--accent); 
+ border-radius: 6px; padding: 10px;
+ background: var(--card); }
+.grid-link { 
+text-decoration: none; }
+
+.grid-image { 
+width: 100%; 
+height: 250px; 
+object-fit: cover; 
+border-radius: 4px; }
+
+.search-bar input { 
+flex: 1; 
+max-width: 500px; }
+
+.chip, .tag { 
+border: 1px solid var(--line);
+border-radius: 12px; padding:
+1px 8px; font-size: 9pt; }
+
+.chip { 
+border-color: var(--accent);
+ font-size: inherit; }
+ 
+
+.chip a, .tag-remove { 
+color: var(--red); 
+text-decoration: none; 
+background: none; border: none; 
+cursor: pointer; }
+
+.tag-line { justify-content: center; margin: 6px 0; gap: 6px; }
+a.tag { color: var(--text); border-color: var(--accent); text-decoration: none; }
+
+/* product page and boxes */
+.flex-section { align-items: center; margin: 15px 0; }
+
+.flex-image { width: 300px; max-width: 100%; border-radius: 6px; }
+
+.autobox, .heading-box { 
+background: var(--accent); 
+color: #fff; padding: 25px; 
+border-radius: 6px; }
+
+.autobox { flex: 1; margin: 10px 0; }
+.autobox p { color: #fff; margin: 0; }
+.heading-box { display: inline-block; font-size: 24pt; text-transform: uppercase; }
+
+
+
+/* forms, tables, lists */
+.stack-form { 
+display: flex; 
+flex-direction: column; 
+gap: 12px; 
+max-width: 500px; }
+
+.stack-form label { display: flex; flex-direction: column; gap: 4px; }
+
+.inline-form { display: inline-flex; gap: 8px; margin: 0; }
+
+.error { color: var(--red); }
+
+.flash, .legend { border: 1px solid var(--accent); border-radius: 6px; padding: 8px 12px; }
+
+.legend { display: inline-block; border-style: dashed; font-size: 10pt; margin-top: 20px; }
+
+.empty-message { text-align: center; padding: 40px; }
+
+.data-table { border-collapse: collapse; width: 100%; }
+
+.data-table th, .data-table td { 
+border: 1px solid var(--line); 
+padding: 8px; 
+text-align: left; }
+
+.wishlist-summary-item, .admin-row { 
+display: flex; 
+align-items: center;
+gap: 15px; 
+background: var(--card);
+border: 2px solid var(--accent); 
+border-radius: 6px; padding: 15px; 
+margin: 10px 0; }
+
+.wishlist-item-title, .admin-info { flex: 1; color: var(--text); }
+
+.remove-text-btn { 
+color: var(--red);
+background: none; 
+border: none; 
+text-decoration: underline; 
+cursor: pointer; }
+
+.share-note { position: fixed; right: 10px; top: 50%; width: 170px; background: var(--card); border: 2px solid var(--blue); border-radius: 6px; padding: 10px; font-size: 10pt; }
+
+/* media stuff */
+@media (max-width: 600px) { 
+body { margin: 10px; } 
+.flex-section { flex-direction: column; } 
+.share-note { position: static; width: auto; } }
+
+@media print { nav, button, .button2, .button3, .theme-btn, .user-box, footer { 
+display: none !important; } 
+body { background: #fff; color: #000; } }
