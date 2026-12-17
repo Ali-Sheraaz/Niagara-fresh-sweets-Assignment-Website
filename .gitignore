@@ -1,0 +1,9 @@
+# the database holds real (hashed) user accounts: don't publish it
+data/*.db
+data/*.db-journal
+*.db
+
+# files that are only for submitting or debugging
+*.zip
+dbtest.php
+ping.txt
